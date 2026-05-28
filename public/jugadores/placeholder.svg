@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <rect width="200" height="200" fill="#111"/>
+  <!-- Silhouette head -->
+  <circle cx="100" cy="72" r="28" fill="#1a1a1a"/>
+  <!-- Silhouette body -->
+  <path d="M52 200 Q52 148 100 148 Q148 148 148 200Z" fill="#1a1a1a"/>
+  <!-- Neon accent line -->
+  <line x1="0" y1="199" x2="200" y2="199" stroke="#00ff87" stroke-width="1" opacity="0.3"/>
+</svg>

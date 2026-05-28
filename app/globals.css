@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+/* ── Brand tokens ─────────────────────────────────────────────────────────── */
+:root {
+  /* Base */
+  --color-pitch-black: #0a0a0a;
+  --color-off-black:   #111111;
+  --color-coal:        #1a1a1a;
+  --color-graphite:    #2a2a2a;
+  --color-smoke:       #3d3d3d;
+  --color-ash:         #6b6b6b;
+  --color-silver:      #a8a8a8;
+  --color-chalk:       #e8e8e8;
+  --color-white:       #f9f9f9;
+
+  /* Neon accents — change these to match the logo palette later */
+  --color-neon:        #00ff87;   /* primary electric green */
+  --color-neon-dim:    #00cc6a;   /* hover / pressed */
+  --color-neon-glow:   rgba(0, 255, 135, 0.18);
+  --color-neon-alt:    #39ff14;   /* alt green for variety */
+  --color-spark:       #b4ff00;   /* yellow-green highlight */
+  --color-volt:        #ccff00;   /* warm accent */
+
+  /* Semantic */
+  --background: var(--color-off-black);
+  --foreground: var(--color-chalk);
+  --card-bg:    var(--color-coal);
+  --border:     var(--color-graphite);
+}
+
+@theme inline {
+  --color-pitch-black: var(--color-pitch-black);
+  --color-off-black:   var(--color-off-black);
+  --color-coal:        var(--color-coal);
+  --color-graphite:    var(--color-graphite);
+  --color-smoke:       var(--color-smoke);
+  --color-ash:         var(--color-ash);
+  --color-silver:      var(--color-silver);
+  --color-chalk:       var(--color-chalk);
+  --color-white:       var(--color-white);
+  --color-neon:        var(--color-neon);
+  --color-neon-dim:    var(--color-neon-dim);
+  --color-neon-glow:   var(--color-neon-glow);
+  --color-neon-alt:    var(--color-neon-alt);
+  --color-spark:       var(--color-spark);
+  --color-volt:        var(--color-volt);
+  --color-background:  var(--background);
+  --color-foreground:  var(--foreground);
+  --font-sans:         var(--font-geist-sans);
+  --font-mono:         var(--font-geist-mono);
+}
+
+/* ── Base styles ──────────────────────────────────────────────────────────── */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-off-black);
+  color: var(--color-chalk);
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+  min-height: 100vh;
+}
+
+/* ── Neon glow utilities ──────────────────────────────────────────────────── */
+.glow-neon {
+  text-shadow: 0 0 8px var(--color-neon), 0 0 20px var(--color-neon-glow);
+}
+.glow-box {
+  box-shadow: 0 0 12px var(--color-neon-glow), 0 0 1px var(--color-neon);
+}
+.glow-border {
+  box-shadow: inset 0 0 0 1px var(--color-neon), 0 0 10px var(--color-neon-glow);
+}
+
+/* ── Scrollbar ────────────────────────────────────────────────────────────── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--color-off-black); }
+::-webkit-scrollbar-thumb { background: var(--color-graphite); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--color-neon-dim); }
+
+/* ── Selection ────────────────────────────────────────────────────────────── */
+::selection {
+  background: var(--color-neon-glow);
+  color: var(--color-neon);
+}

@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "temporada": "2024-25",
+    "fecha": "2024-09-01",
+    "titulo": "El origen del caos",
+    "descripcion": "Siete amigos, un grupo de WhatsApp llamado 'Los que no saben jugar', y una apuesta: montar un equipo de fútbol 7. Nadie tenía botas adecuadas. Sergio apareció con zapatillas de tenis.",
+    "tipo": "hito",
+    "imagen": "/momentos/origen.jpg",
+    "etiquetas": ["fundación", "primera temporada"]
+  },
+  {
+    "id": 2,
+    "temporada": "2024-25",
+    "fecha": "2024-09-15",
+    "titulo": "El nombre que nadie olvidará",
+    "descripcion": "Después de 45 minutos de debate y tres opciones descartadas, alguien dijo 'Real Suciedad Harambe' en broma. Por unanimidad pasó a ser el nombre oficial. El logo tardó otro mes.",
+    "tipo": "hito",
+    "imagen": "/momentos/nombre.jpg",
+    "etiquetas": ["fundación", "nombre", "identidad"]
+  },
+  {
+    "id": 3,
+    "temporada": "2024-25",
+    "fecha": "2024-10-05",
+    "titulo": "Primera victoria",
+    "descripcion": "3-1 contra el Barrio Bellavista FC. Carlos marcó dos. Todos actuaron como si hubieran ganado el Mundial. Había cuatro espectadores, tres de ellos eran novias obligadas a venir.",
+    "tipo": "victoria",
+    "imagen": "/momentos/primera-victoria.jpg",
+    "etiquetas": ["primera temporada", "hito"]
+  },
+  {
+    "id": 4,
+    "temporada": "2024-25",
+    "fecha": "2025-01-18",
+    "titulo": "La goleada legendaria",
+    "descripcion": "8-0 al Papelería Roca CF. No es orgullo, es documentación. Raúl se metió cuatro. El portero rival lloró. Nadie lo confirmará.",
+    "tipo": "victoria",
+    "imagen": "/momentos/goleada.jpg",
+    "etiquetas": ["primera temporada", "record"]
+  },
+  {
+    "id": 5,
+    "temporada": "2024-25",
+    "fecha": "2025-05-10",
+    "titulo": "Campeones de liga",
+    "descripcion": "Primer título. La foto del equipo con el trofeo sigue siendo el fondo de pantalla de tres teléfonos. Zzen Labs celebró con nosotros y desde entonces son nuestros patrocinadores.",
+    "tipo": "titulo",
+    "imagen": "/momentos/campeones.jpg",
+    "etiquetas": ["primera temporada", "titulo", "zzen"]
+  },
+  {
+    "id": 6,
+    "temporada": "2025-26",
+    "fecha": "2025-07-01",
+    "titulo": "Empieza el documental",
+    "descripcion": "Decidimos grabar la temporada completa. Un trípode, una cámara prestada y muchas ideas. El objetivo: capturar lo que significa este equipo más allá del fútbol.",
+    "tipo": "documental",
+    "imagen": "/momentos/documental.jpg",
+    "etiquetas": ["segunda temporada", "documental"]
+  },
+  {
+    "id": 7,
+    "temporada": "2025-26",
+    "fecha": "2025-09-14",
+    "titulo": "Debut de temporada",
+    "descripcion": "3-1 contra Los Galácticos FC. Carlos con dobletes en el primer partido. La cámara capturó el gol del 3-1 desde ángulo perfecto. Primer material del documental.",
+    "tipo": "partido",
+    "imagen": "/momentos/debut-25.jpg",
+    "etiquetas": ["segunda temporada", "liga"]
+  },
+  {
+    "id": 8,
+    "temporada": "2025-26",
+    "fecha": "2025-11-30",
+    "titulo": "Debut en la Champions Regional",
+    "descripcion": "Nuestro primer partido en una competición regional. Perdimos 0-1 pero el ambiente fue una locura. Por primera vez salimos en la web de la federación.",
+    "tipo": "hito",
+    "imagen": "/momentos/champions-debut.jpg",
+    "etiquetas": ["segunda temporada", "champions", "hito"]
+  },
+  {
+    "id": 9,
+    "temporada": "2025-26",
+    "fecha": "2025-12-14",
+    "titulo": "Clasificados en Champions",
+    "descripcion": "El empate contra Polígono Athletic nos mete en la siguiente ronda. El vestuario explotó. Tres jugadores llamaron a sus madres para contárselo. El cámara lo grabó todo.",
+    "tipo": "hito",
+    "imagen": "/momentos/clasificados-champions.jpg",
+    "etiquetas": ["segunda temporada", "champions", "hito"]
+  },
+  {
+    "id": 10,
+    "temporada": "2025-26",
+    "fecha": "2026-01-11",
+    "titulo": "Hat-trick de Karaoke",
+    "descripcion": "Carlos anotó tres en el primer tiempo contra Los Dormilones CF. Cuando salió al descanso le pusieron 'Karaoke' definitivamente porque nunca para de pedir la pelota.",
+    "tipo": "record",
+    "imagen": "/momentos/hattrick.jpg",
+    "etiquetas": ["segunda temporada", "record", "carlos"]
+  }
+]

@@ -1,0 +1,180 @@
+[
+  {
+    "id": 1,
+    "fecha": "2025-09-14",
+    "rival": "Los Galácticos FC",
+    "golesA": 3,
+    "golesC": 1,
+    "competicion": "Liga Empresas",
+    "jornada": 1,
+    "goleadores": [
+      { "jugadorId": 2, "minuto": 12 },
+      { "jugadorId": 5, "minuto": 34 },
+      { "jugadorId": 2, "minuto": 51 }
+    ],
+    "nota": "Debut de temporada. Carlos se destapó desde el primer día."
+  },
+  {
+    "id": 2,
+    "fecha": "2025-09-21",
+    "rival": "Cervecería Atlética",
+    "golesA": 2,
+    "golesC": 2,
+    "competicion": "Liga Empresas",
+    "jornada": 2,
+    "goleadores": [
+      { "jugadorId": 1, "minuto": 8 },
+      { "jugadorId": 7, "minuto": 45 }
+    ],
+    "nota": "Empate en el último minuto. El Fontanero se lesionó la rodilla."
+  },
+  {
+    "id": 3,
+    "fecha": "2025-09-28",
+    "rival": "Delicias United",
+    "golesA": 5,
+    "golesC": 0,
+    "competicion": "Liga Empresas",
+    "jornada": 3,
+    "goleadores": [
+      { "jugadorId": 2, "minuto": 5 },
+      { "jugadorId": 5, "minuto": 17 },
+      { "jugadorId": 2, "minuto": 22 },
+      { "jugadorId": 1, "minuto": 38 },
+      { "jugadorId": 5, "minuto": 42 }
+    ],
+    "nota": "Noche perfecta. El árbitro era ciego pero da igual."
+  },
+  {
+    "id": 4,
+    "fecha": "2025-10-05",
+    "rival": "Techno Bokerón",
+    "golesA": 1,
+    "golesC": 2,
+    "competicion": "Liga Empresas",
+    "jornada": 4,
+    "goleadores": [
+      { "jugadorId": 2, "minuto": 30 }
+    ],
+    "nota": "Primera derrota. No hablemos de esto."
+  },
+  {
+    "id": 5,
+    "fecha": "2025-10-12",
+    "rival": "Asfalto SC",
+    "golesA": 4,
+    "golesC": 1,
+    "competicion": "Liga Empresas",
+    "jornada": 5,
+    "goleadores": [
+      { "jugadorId": 5, "minuto": 7 },
+      { "jugadorId": 2, "minuto": 19 },
+      { "jugadorId": 7, "minuto": 33 },
+      { "jugadorId": 3, "minuto": 48 }
+    ],
+    "nota": "Vuelta al buen fútbol. El Profe metió uno de cabeza, un escándalo."
+  },
+  {
+    "id": 6,
+    "fecha": "2025-10-26",
+    "rival": "FC Carpinteros",
+    "golesA": 2,
+    "golesC": 0,
+    "competicion": "Liga Empresas",
+    "jornada": 6,
+    "goleadores": [
+      { "jugadorId": 1, "minuto": 25 },
+      { "jugadorId": 5, "minuto": 40 }
+    ],
+    "nota": "Portería a cero. Sergio voló en el minuto 39."
+  },
+  {
+    "id": 7,
+    "fecha": "2025-11-09",
+    "rival": "Cañas & Metas CF",
+    "golesA": 3,
+    "golesC": 3,
+    "competicion": "Liga Empresas",
+    "jornada": 7,
+    "goleadores": [
+      { "jugadorId": 2, "minuto": 10 },
+      { "jugadorId": 6, "minuto": 22 },
+      { "jugadorId": 2, "minuto": 37 }
+    ],
+    "nota": "Empate épico. Íbamos 3-1 y se pusieron al 3-3. Hay que mejorar la concentración."
+  },
+  {
+    "id": 8,
+    "fecha": "2025-11-16",
+    "rival": "Deportivo Contable",
+    "golesA": 6,
+    "golesC": 2,
+    "competicion": "Liga Empresas",
+    "jornada": 8,
+    "goleadores": [
+      { "jugadorId": 2, "minuto": 3 },
+      { "jugadorId": 2, "minuto": 15 },
+      { "jugadorId": 5, "minuto": 28 },
+      { "jugadorId": 1, "minuto": 33 },
+      { "jugadorId": 7, "minuto": 41 },
+      { "jugadorId": 2, "minuto": 46 }
+    ],
+    "nota": "Hat-trick de Karaoke. Documental modo ON."
+  },
+  {
+    "id": 9,
+    "fecha": "2025-11-30",
+    "rival": "El Colesterol Rampante",
+    "golesA": 0,
+    "golesC": 1,
+    "competicion": "Champions Regional",
+    "fase": "Grupos",
+    "goleadores": [],
+    "nota": "Debut en la Champions. Perdimos pero aprendimos. O eso decimos."
+  },
+  {
+    "id": 10,
+    "fecha": "2025-12-07",
+    "rival": "Betis de la Huerta",
+    "golesA": 3,
+    "golesC": 1,
+    "competicion": "Champions Regional",
+    "fase": "Grupos",
+    "goleadores": [
+      { "jugadorId": 2, "minuto": 14 },
+      { "jugadorId": 5, "minuto": 29 },
+      { "jugadorId": 7, "minuto": 44 }
+    ],
+    "nota": "Primera victoria en Champions. Noche histórica."
+  },
+  {
+    "id": 11,
+    "fecha": "2025-12-14",
+    "rival": "Polígono Athletic",
+    "golesA": 2,
+    "golesC": 2,
+    "competicion": "Champions Regional",
+    "fase": "Grupos",
+    "goleadores": [
+      { "jugadorId": 2, "minuto": 18 },
+      { "jugadorId": 6, "minuto": 36 }
+    ],
+    "nota": "Empate que nos clasifica. Celebración épica en el vestuario."
+  },
+  {
+    "id": 12,
+    "fecha": "2026-01-11",
+    "rival": "Los Dormilones CF",
+    "golesA": 4,
+    "golesC": 0,
+    "competicion": "Liga Empresas",
+    "jornada": 9,
+    "goleadores": [
+      { "jugadorId": 2, "minuto": 6 },
+      { "jugadorId": 5, "minuto": 20 },
+      { "jugadorId": 2, "minuto": 31 },
+      { "jugadorId": 7, "minuto": 50 }
+    ],
+    "nota": "Vuelta al ruedo en liga. Sin piedad."
+  }
+]

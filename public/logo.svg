@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <!-- Placeholder circular badge — replace with your real logo at public/logo.png -->
+  <circle cx="60" cy="60" r="58" stroke="#00ff87" stroke-width="2" fill="#111"/>
+  <circle cx="60" cy="60" r="48" stroke="#2a2a2a" stroke-width="1" fill="#111"/>
+  <!-- Soccer ball simplified -->
+  <circle cx="60" cy="55" r="20" stroke="#00ff87" stroke-width="1.5" fill="#1a1a1a"/>
+  <path d="M60 35 L66 48 L60 46 L54 48 Z" fill="#00ff87" opacity="0.8"/>
+  <path d="M60 75 L54 62 L60 64 L66 62 Z" fill="#00ff87" opacity="0.8"/>
+  <path d="M40 55 L53 49 L51 55 L53 61 Z" fill="#00ff87" opacity="0.8"/>
+  <path d="M80 55 L67 49 L69 55 L67 61 Z" fill="#00ff87" opacity="0.8"/>
+  <!-- Club name -->
+  <text x="60" y="98" text-anchor="middle" fill="#00ff87" font-family="Arial,sans-serif" font-size="7" font-weight="700" letter-spacing="1">REAL SUCIEDAD</text>
+  <text x="60" y="108" text-anchor="middle" fill="#a8a8a8" font-family="Arial,sans-serif" font-size="6" letter-spacing="2">HARAMBE</text>
+</svg>

@@ -1,0 +1,135 @@
+[
+  {
+    "id": 1,
+    "nombre": "Víctor Torio",
+    "mote": "El Arquitecto",
+    "posicion": "MED",
+    "numero": 8,
+    "foto": "/jugadores/victor.jpg",
+    "stats": {
+      "ritmo": 72,
+      "tiro": 65,
+      "pase": 84,
+      "regate": 78,
+      "defensa": 60,
+      "fisico": 70
+    },
+    "goles": 4,
+    "asistencias": 9,
+    "partidos": 12
+  },
+  {
+    "id": 2,
+    "nombre": "Carlos Ruiz",
+    "mote": "Karaoke",
+    "posicion": "DC",
+    "numero": 9,
+    "foto": "/jugadores/carlos.jpg",
+    "stats": {
+      "ritmo": 80,
+      "tiro": 88,
+      "pase": 62,
+      "regate": 74,
+      "defensa": 35,
+      "fisico": 76
+    },
+    "goles": 14,
+    "asistencias": 3,
+    "partidos": 12
+  },
+  {
+    "id": 3,
+    "nombre": "Alejandro Mora",
+    "mote": "El Profe",
+    "posicion": "DFC",
+    "numero": 4,
+    "foto": "/jugadores/alejandro.jpg",
+    "stats": {
+      "ritmo": 58,
+      "tiro": 40,
+      "pase": 68,
+      "regate": 50,
+      "defensa": 85,
+      "fisico": 82
+    },
+    "goles": 1,
+    "asistencias": 2,
+    "partidos": 11
+  },
+  {
+    "id": 4,
+    "nombre": "Sergio Blanco",
+    "mote": "Blanco Sucio",
+    "posicion": "PT",
+    "numero": 1,
+    "foto": "/jugadores/sergio.jpg",
+    "stats": {
+      "ritmo": 55,
+      "tiro": 30,
+      "pase": 60,
+      "regate": 40,
+      "defensa": 90,
+      "fisico": 80
+    },
+    "goles": 0,
+    "asistencias": 0,
+    "partidos": 10
+  },
+  {
+    "id": 5,
+    "nombre": "Raúl Fernández",
+    "mote": "La Sanguijuela",
+    "posicion": "EXT",
+    "numero": 11,
+    "foto": "/jugadores/raul.jpg",
+    "stats": {
+      "ritmo": 88,
+      "tiro": 70,
+      "pase": 72,
+      "regate": 82,
+      "defensa": 45,
+      "fisico": 68
+    },
+    "goles": 7,
+    "asistencias": 6,
+    "partidos": 12
+  },
+  {
+    "id": 6,
+    "nombre": "David Pons",
+    "mote": "El Fontanero",
+    "posicion": "DFC",
+    "numero": 5,
+    "foto": "/jugadores/david.jpg",
+    "stats": {
+      "ritmo": 60,
+      "tiro": 45,
+      "pase": 65,
+      "regate": 55,
+      "defensa": 82,
+      "fisico": 86
+    },
+    "goles": 2,
+    "asistencias": 1,
+    "partidos": 9
+  },
+  {
+    "id": 7,
+    "nombre": "Miguel Ángel Torres",
+    "mote": "Miguelón",
+    "posicion": "MED",
+    "numero": 6,
+    "foto": "/jugadores/miguel.jpg",
+    "stats": {
+      "ritmo": 65,
+      "tiro": 60,
+      "pase": 76,
+      "regate": 68,
+      "defensa": 72,
+      "fisico": 75
+    },
+    "goles": 3,
+    "asistencias": 5,
+    "partidos": 11
+  }
+]
