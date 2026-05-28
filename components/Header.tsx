@@ -15,21 +15,21 @@ export default function Header() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 bg-[#0a0a0a]/90 backdrop-blur-sm border-b border-[#1a1a1a]">
+    <header className="fixed top-0 left-0 right-0 z-50 bg-[#0a0a0a]/95 backdrop-blur-sm border-b border-[#333]">
       <div className="max-w-6xl mx-auto px-4 h-14 flex items-center justify-between gap-4">
 
         {/* Logo + name */}
         <Link href="#home" className="flex items-center gap-3 group shrink-0" onClick={() => setOpen(false)}>
-          <div className="relative w-8 h-8 rounded-full overflow-hidden ring-1 ring-[#2a2a2a] group-hover:ring-[#00ff87] transition-all duration-300">
+          <div className="relative w-9 h-9 rounded-full overflow-hidden ring-1 ring-[#555] group-hover:ring-[#00ff87] transition-all duration-300">
             <Image
-              src="/logo.svg"
+              src="/logo.jpeg"
               alt="Real Suciedad Harambe"
               fill
               className="object-cover"
               priority
             />
           </div>
-          <span className="font-bold text-sm tracking-widest uppercase text-[#e8e8e8] group-hover:text-[#00ff87] transition-colors duration-300">
+          <span className="font-bold text-sm tracking-widest uppercase text-white group-hover:text-[#00ff87] transition-colors duration-300">
             RSH
           </span>
         </Link>
@@ -40,23 +40,23 @@ export default function Header() {
             <a
               key={l.href}
               href={l.href}
-              className="text-xs font-medium tracking-widest uppercase text-[#6b6b6b] hover:text-[#00ff87] transition-colors duration-200"
+              className="text-xs font-medium tracking-widest uppercase text-[#aaa] hover:text-[#00ff87] transition-colors duration-200"
             >
               {l.label}
             </a>
           ))}
         </nav>
 
-        {/* Sponsor — right side */}
+        {/* Sponsor */}
         <a
           href="https://zzenlabs.com"
           target="_blank"
           rel="noopener noreferrer"
-          className="hidden md:flex items-center gap-2 text-[10px] tracking-widest uppercase text-[#3d3d3d] hover:text-[#6b6b6b] transition-colors duration-200 shrink-0"
+          className="hidden md:flex items-center gap-1.5 text-[10px] tracking-widest uppercase shrink-0"
           title="Patrocinador oficial"
         >
-          <span className="text-[#2a2a2a]">by</span>
-          <span className="font-bold text-[#6b6b6b] hover:text-[#00ff87] transition-colors">Zzen Labs</span>
+          <span className="text-[#555]">by</span>
+          <span className="font-bold text-[#aaa] hover:text-[#00ff87] transition-colors">Zzen Labs</span>
         </a>
 
         {/* Mobile hamburger */}
@@ -65,27 +65,27 @@ export default function Header() {
           onClick={() => setOpen(!open)}
           aria-label="Toggle menu"
         >
-          <span className={`block w-5 h-0.5 bg-[#e8e8e8] transition-all duration-200 ${open ? "rotate-45 translate-y-2" : ""}`} />
-          <span className={`block w-5 h-0.5 bg-[#e8e8e8] transition-all duration-200 ${open ? "opacity-0" : ""}`} />
-          <span className={`block w-5 h-0.5 bg-[#e8e8e8] transition-all duration-200 ${open ? "-rotate-45 -translate-y-2" : ""}`} />
+          <span className={`block w-5 h-0.5 bg-white transition-all duration-200 ${open ? "rotate-45 translate-y-2" : ""}`} />
+          <span className={`block w-5 h-0.5 bg-white transition-all duration-200 ${open ? "opacity-0" : ""}`} />
+          <span className={`block w-5 h-0.5 bg-white transition-all duration-200 ${open ? "-rotate-45 -translate-y-2" : ""}`} />
         </button>
       </div>
 
       {/* Mobile menu */}
       {open && (
-        <div className="md:hidden border-t border-[#1a1a1a] bg-[#0a0a0a] px-4 py-4 flex flex-col gap-4">
+        <div className="md:hidden border-t border-[#333] bg-[#0a0a0a] px-4 py-4 flex flex-col gap-4">
           {navLinks.map((l) => (
             <a
               key={l.href}
               href={l.href}
               onClick={() => setOpen(false)}
-              className="text-sm font-medium tracking-widest uppercase text-[#6b6b6b] hover:text-[#00ff87] transition-colors"
+              className="text-sm font-medium tracking-widest uppercase text-[#aaa] hover:text-[#00ff87] transition-colors"
             >
               {l.label}
             </a>
           ))}
-          <span className="text-[10px] uppercase tracking-widest text-[#2a2a2a] pt-2 border-t border-[#1a1a1a]">
-            Patrocinado por <span className="text-[#3d3d3d]">Zzen Labs</span>
+          <span className="text-[10px] uppercase tracking-widest text-[#555] pt-2 border-t border-[#333]">
+            Patrocinado por <span className="text-[#aaa]">Zzen Labs</span>
           </span>
         </div>
       )}

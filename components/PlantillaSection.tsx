@@ -36,11 +36,11 @@ function FifaCard({ j }: { j: Jugador }) {
   return (
     <div className="group relative w-[200px] select-none cursor-default">
       {/* Card body */}
-      <div className="relative bg-[#111] border border-[#2a2a2a] group-hover:border-[#00ff87]/40 transition-all duration-300 overflow-hidden"
+      <div className="relative bg-[#111] border border-[#555] group-hover:border-[#00ff87]/40 transition-all duration-300 overflow-hidden"
            style={{ aspectRatio: "200/280" }}>
 
         {/* Top band */}
-        <div className="absolute top-0 left-0 right-0 h-[90px] bg-gradient-to-b from-[#1a1a1a] to-transparent" />
+        <div className="absolute top-0 left-0 right-0 h-[90px] bg-gradient-to-b from-[#333] to-transparent" />
 
         {/* Rating + pos — top left */}
         <div className="absolute top-3 left-3 z-10 leading-none">
@@ -53,7 +53,7 @@ function FifaCard({ j }: { j: Jugador }) {
 
         {/* Number — top right */}
         <div className="absolute top-3 right-3 z-10">
-          <p className="text-[11px] font-bold text-[#3d3d3d]">#{j.numero}</p>
+          <p className="text-[11px] font-bold text-[#777]">#{j.numero}</p>
         </div>
 
         {/* Player image */}
@@ -74,24 +74,24 @@ function FifaCard({ j }: { j: Jugador }) {
           <p className="text-xs font-black tracking-widest uppercase text-[#e8e8e8] truncate leading-tight">
             {j.nombre.split(" ")[0]} <span className="text-[#f9f9f9] font-black">{j.nombre.split(" ").slice(1).join(" ")}</span>
           </p>
-          <p className="text-[9px] tracking-[0.3em] uppercase text-[#3d3d3d] mt-0.5">{j.mote}</p>
+          <p className="text-[9px] tracking-[0.3em] uppercase text-[#777] mt-0.5">{j.mote}</p>
         </div>
 
         {/* Divider */}
-        <div className="mx-3 h-px bg-[#1a1a1a] group-hover:bg-[#00ff87]/20 transition-colors" />
+        <div className="mx-3 h-px bg-[#333] group-hover:bg-[#00ff87]/20 transition-colors" />
 
         {/* Stats grid */}
         <div className="grid grid-cols-3 gap-px px-3 pt-2 pb-3">
           {Object.entries(j.stats).map(([key, val]) => (
             <div key={key} className="text-center">
               <p className="text-[13px] font-black text-[#e8e8e8] leading-none">{val}</p>
-              <p className="text-[8px] tracking-wider text-[#3d3d3d] mt-0.5">{STAT_LABELS[key]}</p>
+              <p className="text-[8px] tracking-wider text-[#777] mt-0.5">{STAT_LABELS[key]}</p>
             </div>
           ))}
         </div>
 
         {/* Bottom strip: G / A / PJ */}
-        <div className="absolute bottom-0 left-0 right-0 flex border-t border-[#1a1a1a] bg-[#0d0d0d]">
+        <div className="absolute bottom-0 left-0 right-0 flex border-t border-[#333] bg-[#0d0d0d]">
           {[
             { label: "G", value: golesReal },
             { label: "A", value: j.asistencias },
@@ -99,7 +99,7 @@ function FifaCard({ j }: { j: Jugador }) {
           ].map((s) => (
             <div key={s.label} className="flex-1 text-center py-1.5">
               <p className="text-[11px] font-bold text-[#00ff87] leading-none">{s.value}</p>
-              <p className="text-[8px] tracking-wider text-[#2a2a2a]">{s.label}</p>
+              <p className="text-[8px] tracking-wider text-[#555]">{s.label}</p>
             </div>
           ))}
         </div>
@@ -126,20 +126,20 @@ export default function PlantillaSection() {
   ].filter((g) => g.jugadores.length > 0);
 
   return (
-    <section className="border-t border-[#1a1a1a] py-24">
+    <section className="border-t border-[#333] py-24">
       <SectionAnchor id="plantilla" />
       <div className="max-w-6xl mx-auto px-4">
 
         {/* Header */}
         <div className="flex items-center gap-4 mb-4">
           <span className="text-[10px] tracking-[0.4em] uppercase text-[#00ff87] font-medium">Plantilla</span>
-          <div className="h-px flex-1 bg-[#1a1a1a]" />
+          <div className="h-px flex-1 bg-[#333]" />
         </div>
         <div className="mb-12">
           <h2 className="text-4xl md:text-5xl font-black tracking-tight text-[#f9f9f9]">Los elegidos.</h2>
-          <p className="text-[#6b6b6b] text-sm mt-2">
+          <p className="text-[#999] text-sm mt-2">
             Siete hombres. Stats reales, egos inventados. Datos actualizados desde{" "}
-            <code className="text-[#3d3d3d] text-xs">partidos.json</code>.
+            <code className="text-[#777] text-xs">partidos.json</code>.
           </p>
         </div>
 
@@ -147,7 +147,7 @@ export default function PlantillaSection() {
         <div className="space-y-14">
           {grupos.map((grupo) => (
             <div key={grupo.label}>
-              <p className="text-[9px] tracking-[0.4em] uppercase text-[#3d3d3d] font-medium mb-6">
+              <p className="text-[9px] tracking-[0.4em] uppercase text-[#777] font-medium mb-6">
                 {grupo.label}
               </p>
               <div className="flex flex-wrap gap-5">
@@ -162,8 +162,8 @@ export default function PlantillaSection() {
         {/* Leyenda stats */}
         <div className="mt-16 flex flex-wrap gap-x-6 gap-y-1">
           {Object.entries(STAT_LABELS).map(([full, short]) => (
-            <span key={short} className="text-[9px] tracking-widest text-[#2a2a2a] uppercase">
-              <span className="text-[#3d3d3d]">{short}</span> = {full}
+            <span key={short} className="text-[9px] tracking-widest text-[#555] uppercase">
+              <span className="text-[#777]">{short}</span> = {full}
             </span>
           ))}
         </div>

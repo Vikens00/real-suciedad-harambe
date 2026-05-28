@@ -8,7 +8,7 @@ const TIPO_CONFIG: Record<string, { label: string; color: string; dot: string }>
   titulo:     { label: "Título",     color: "text-[#ccff00]  border-[#ccff00]/30",  dot: "bg-[#ccff00]" },
   record:     { label: "Récord",     color: "text-[#39ff14]  border-[#39ff14]/30",  dot: "bg-[#39ff14]" },
   documental: { label: "Documental", color: "text-[#a8a8a8]  border-[#a8a8a8]/30",  dot: "bg-[#a8a8a8]" },
-  partido:    { label: "Partido",    color: "text-[#6b6b6b]  border-[#6b6b6b]/30",  dot: "bg-[#6b6b6b]" },
+  partido:    { label: "Partido",    color: "text-[#999]  border-[#999]/30",  dot: "bg-[#999]" },
 };
 
 function MomentoCard({ m, reverse }: { m: Momento; reverse: boolean }) {
@@ -22,7 +22,7 @@ function MomentoCard({ m, reverse }: { m: Momento; reverse: boolean }) {
   return (
     <div className={`group flex gap-6 md:gap-10 items-start ${reverse ? "md:flex-row-reverse" : ""}`}>
       {/* Image */}
-      <div className="relative w-40 md:w-52 shrink-0 aspect-[4/3] overflow-hidden bg-[#111] border border-[#1a1a1a] group-hover:border-[#00ff87]/30 transition-colors duration-300">
+      <div className="relative w-40 md:w-52 shrink-0 aspect-[4/3] overflow-hidden bg-[#111] border border-[#333] group-hover:border-[#00ff87]/30 transition-colors duration-300">
         <ImageWithFallback
           src={m.imagen}
           fallbackSrc="/momentos/placeholder.svg"
@@ -39,16 +39,16 @@ function MomentoCard({ m, reverse }: { m: Momento; reverse: boolean }) {
           <span className={`text-[9px] font-bold tracking-widest uppercase border px-2 py-0.5 ${cfg.color}`}>
             {cfg.label}
           </span>
-          <span className="text-[9px] text-[#2a2a2a] tracking-wider">{fecha}</span>
+          <span className="text-[9px] text-[#555] tracking-wider">{fecha}</span>
         </div>
         <h3 className="text-base md:text-lg font-black tracking-tight text-[#e8e8e8] leading-tight mb-2 group-hover:text-[#f9f9f9] transition-colors">
           {m.titulo}
         </h3>
-        <p className="text-sm text-[#6b6b6b] leading-relaxed">{m.descripcion}</p>
+        <p className="text-sm text-[#999] leading-relaxed">{m.descripcion}</p>
         {m.etiquetas.length > 0 && (
           <div className="flex flex-wrap gap-1.5 mt-3">
             {m.etiquetas.map((tag) => (
-              <span key={tag} className="text-[8px] tracking-widest uppercase text-[#2a2a2a] border border-[#1a1a1a] px-2 py-0.5">
+              <span key={tag} className="text-[8px] tracking-widest uppercase text-[#555] border border-[#333] px-2 py-0.5">
                 {tag}
               </span>
             ))}
@@ -63,22 +63,22 @@ export default function DocumentalSection() {
   const temporadas = [...new Set(momentos.map((m) => m.temporada))].sort();
 
   return (
-    <section className="border-t border-[#1a1a1a] py-24">
+    <section className="border-t border-[#333] py-24">
       <SectionAnchor id="documental" />
       <div className="max-w-6xl mx-auto px-4">
 
         {/* Header */}
         <div className="flex items-center gap-4 mb-4">
           <span className="text-[10px] tracking-[0.4em] uppercase text-[#00ff87] font-medium">Documental</span>
-          <div className="h-px flex-1 bg-[#1a1a1a]" />
-          <span className="text-[9px] tracking-widest uppercase text-[#2a2a2a] flex items-center gap-1.5">
+          <div className="h-px flex-1 bg-[#333]" />
+          <span className="text-[9px] tracking-widest uppercase text-[#555] flex items-center gap-1.5">
             <span className="w-1.5 h-1.5 rounded-full bg-[#00ff87] animate-pulse" />
             En rodaje
           </span>
         </div>
         <div className="mb-16">
           <h2 className="text-4xl md:text-5xl font-black tracking-tight text-[#f9f9f9]">La historia.</h2>
-          <p className="text-[#6b6b6b] text-sm mt-2 max-w-lg">
+          <p className="text-[#999] text-sm mt-2 max-w-lg">
             Cada hito, cada gol raro, cada derrota con excusas. Grabado, ordenado y aquí para siempre.
           </p>
         </div>
@@ -101,8 +101,8 @@ export default function DocumentalSection() {
                       Temporada {temp}
                     </p>
                   </div>
-                  <div className="h-px flex-1 bg-[#1a1a1a]" />
-                  <span className="text-[9px] text-[#2a2a2a] tracking-wider shrink-0">
+                  <div className="h-px flex-1 bg-[#333]" />
+                  <span className="text-[9px] text-[#555] tracking-wider shrink-0">
                     {items.length} {items.length === 1 ? "momento" : "momentos"}
                   </span>
                 </div>
@@ -110,7 +110,7 @@ export default function DocumentalSection() {
                 {/* Timeline vertical line + items */}
                 <div className="relative">
                   {/* Vertical line */}
-                  <div className="absolute left-3 top-2 bottom-2 w-px bg-[#1a1a1a] hidden md:block" />
+                  <div className="absolute left-3 top-2 bottom-2 w-px bg-[#333] hidden md:block" />
 
                   <div className="space-y-10">
                     {items.map((m, i) => {
@@ -132,14 +132,14 @@ export default function DocumentalSection() {
         </div>
 
         {/* CTA — el documental sigue */}
-        <div className="mt-20 border border-[#1a1a1a] p-8 text-center">
-          <span className="inline-flex items-center gap-2 text-[9px] uppercase tracking-widest text-[#3d3d3d] mb-4">
+        <div className="mt-20 border border-[#333] p-8 text-center">
+          <span className="inline-flex items-center gap-2 text-[9px] uppercase tracking-widest text-[#777] mb-4">
             <span className="w-1.5 h-1.5 rounded-full bg-[#00ff87] animate-pulse" />
             Temporada 25/26 · Capítulos pendientes
           </span>
           <p className="text-2xl font-black text-[#e8e8e8] mb-2">El documental sigue.</p>
-          <p className="text-sm text-[#3d3d3d] max-w-sm mx-auto">
-            Cada partido añade un capítulo. Edita <code className="text-[#2a2a2a]">momentos.json</code> y aparece aquí automáticamente.
+          <p className="text-sm text-[#777] max-w-sm mx-auto">
+            Cada partido añade un capítulo. Edita <code className="text-[#555]">momentos.json</code> y aparece aquí automáticamente.
           </p>
         </div>
 

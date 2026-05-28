@@ -37,27 +37,26 @@ export default function HomeSection() {
       <div className="relative min-h-screen flex flex-col items-center justify-center text-center px-4 py-24">
         {/* Background grid */}
         <div
-          className="absolute inset-0 opacity-[0.03]"
+          className="absolute inset-0 opacity-[0.04]"
           style={{
             backgroundImage:
               "linear-gradient(#00ff87 1px, transparent 1px), linear-gradient(90deg, #00ff87 1px, transparent 1px)",
             backgroundSize: "60px 60px",
           }}
         />
-
         {/* Glow blob */}
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] rounded-full bg-[#00ff87]/[0.03] blur-[120px] pointer-events-none" />
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] rounded-full bg-[#00ff87]/[0.04] blur-[120px] pointer-events-none" />
 
         <div className="relative z-10 flex flex-col items-center gap-8 max-w-3xl">
           {/* Logo */}
           <div className="relative group">
             <div className="absolute inset-0 rounded-full bg-[#00ff87]/10 blur-2xl scale-110 group-hover:bg-[#00ff87]/20 transition-all duration-500" />
-            <div className="relative w-32 h-32 rounded-full overflow-hidden ring-2 ring-[#2a2a2a] group-hover:ring-[#00ff87] transition-all duration-500">
+            <div className="relative w-36 h-36 rounded-full overflow-hidden ring-2 ring-[#555] group-hover:ring-[#00ff87] transition-all duration-500 bg-white">
               <Image
-                src="/logo.svg"
+                src="/logo.jpeg"
                 alt="Real Suciedad Harambe"
                 fill
-                className="object-cover"
+                className="object-contain p-1"
                 priority
               />
             </div>
@@ -65,10 +64,10 @@ export default function HomeSection() {
 
           {/* Title */}
           <div>
-            <p className="text-[10px] tracking-[0.4em] uppercase text-[#00ff87] font-medium mb-3">
+            <p className="text-[11px] tracking-[0.4em] uppercase text-[#00ff87] font-medium mb-3">
               Fútbol 7 Amateur · Est. 2024
             </p>
-            <h1 className="text-5xl md:text-7xl font-black tracking-tight text-[#f9f9f9] leading-none">
+            <h1 className="text-5xl md:text-7xl font-black tracking-tight text-white leading-none">
               REAL{" "}
               <span className="text-[#00ff87]" style={{ textShadow: "0 0 30px rgba(0,255,135,0.4)" }}>
                 SUCIEDAD
@@ -76,7 +75,7 @@ export default function HomeSection() {
               <br />
               HARAMBE
             </h1>
-            <p className="mt-4 text-[#6b6b6b] text-lg font-light max-w-xl mx-auto leading-relaxed">
+            <p className="mt-5 text-[#bbb] text-lg font-light max-w-xl mx-auto leading-relaxed">
               No somos los mejores. Somos los más nuestros.
             </p>
           </div>
@@ -85,26 +84,26 @@ export default function HomeSection() {
           <div className="flex flex-wrap gap-3 justify-center mt-2">
             <a
               href="#plantilla"
-              className="px-6 py-2.5 bg-[#00ff87] text-[#0a0a0a] text-sm font-bold tracking-widest uppercase rounded-none hover:bg-[#00cc6a] transition-colors duration-200"
+              className="px-6 py-2.5 bg-[#00ff87] text-black text-sm font-bold tracking-widest uppercase hover:bg-[#00cc6a] transition-colors duration-200"
             >
               La plantilla
             </a>
             <a
               href="#documental"
-              className="px-6 py-2.5 border border-[#2a2a2a] text-sm font-medium tracking-widest uppercase text-[#6b6b6b] hover:border-[#00ff87] hover:text-[#00ff87] transition-all duration-200"
+              className="px-6 py-2.5 border border-[#555] text-sm font-medium tracking-widest uppercase text-[#bbb] hover:border-[#00ff87] hover:text-[#00ff87] transition-all duration-200"
             >
               El documental
             </a>
           </div>
 
           {/* Sponsor line */}
-          <p className="text-[10px] tracking-widest uppercase text-[#2a2a2a] mt-4">
+          <p className="text-[11px] tracking-widest uppercase text-[#555] mt-2">
             Patrocinado por{" "}
             <a
               href="https://zzenlabs.com"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-[#3d3d3d] hover:text-[#00ff87] transition-colors font-semibold"
+              className="text-[#888] hover:text-[#00ff87] transition-colors font-semibold"
             >
               Zzen Labs
             </a>
@@ -112,9 +111,9 @@ export default function HomeSection() {
         </div>
 
         {/* Scroll indicator */}
-        <div className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-[#2a2a2a]">
+        <div className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-[#444]">
           <span className="text-[9px] tracking-[0.3em] uppercase">Scroll</span>
-          <div className="w-px h-8 bg-gradient-to-b from-[#2a2a2a] to-transparent" />
+          <div className="w-px h-8 bg-gradient-to-b from-[#444] to-transparent" />
         </div>
       </div>
 
@@ -122,22 +121,22 @@ export default function HomeSection() {
       <div className="max-w-6xl mx-auto px-4 pb-24">
         <div className="flex items-center gap-4 mb-12">
           <span className="text-[10px] tracking-[0.4em] uppercase text-[#00ff87] font-medium">Historia</span>
-          <div className="h-px flex-1 bg-[#1a1a1a]" />
+          <div className="h-px flex-1 bg-[#333]" />
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {historia.map((item) => (
             <div
               key={item.titulo}
-              className="group p-6 border border-[#1a1a1a] hover:border-[#00ff87]/30 bg-[#111] hover:bg-[#111] transition-all duration-300"
+              className="group p-6 border border-[#333] hover:border-[#00ff87]/50 bg-[#111] transition-all duration-300"
             >
               <div className="flex items-start gap-4">
                 <span className="text-2xl mt-0.5 shrink-0">{item.icon}</span>
                 <div>
-                  <h3 className="text-sm font-bold tracking-wider uppercase text-[#e8e8e8] mb-2 group-hover:text-[#00ff87] transition-colors">
+                  <h3 className="text-sm font-bold tracking-wider uppercase text-white mb-2 group-hover:text-[#00ff87] transition-colors">
                     {item.titulo}
                   </h3>
-                  <p className="text-sm text-[#6b6b6b] leading-relaxed">{item.texto}</p>
+                  <p className="text-sm text-[#999] leading-relaxed">{item.texto}</p>
                 </div>
               </div>
             </div>
@@ -145,7 +144,7 @@ export default function HomeSection() {
         </div>
 
         {/* Quick stats strip */}
-        <div className="mt-12 grid grid-cols-2 md:grid-cols-4 gap-px bg-[#1a1a1a]">
+        <div className="mt-12 grid grid-cols-2 md:grid-cols-4 gap-px bg-[#333]">
           {[
             { label: "Temporadas", value: "2" },
             { label: "Títulos", value: "1" },
@@ -159,17 +158,17 @@ export default function HomeSection() {
               >
                 {stat.value}
               </p>
-              <p className="text-[10px] tracking-widest uppercase text-[#3d3d3d] mt-1">{stat.label}</p>
+              <p className="text-[10px] tracking-widest uppercase text-[#777] mt-1">{stat.label}</p>
             </div>
           ))}
         </div>
 
         {/* Zzen Labs sponsor block */}
-        <div className="mt-12 border border-[#1a1a1a] p-8 flex flex-col md:flex-row items-center justify-between gap-6">
+        <div className="mt-12 border border-[#333] p-8 flex flex-col md:flex-row items-center justify-between gap-6">
           <div>
-            <p className="text-[9px] tracking-[0.4em] uppercase text-[#2a2a2a] mb-1">Patrocinador oficial</p>
-            <p className="text-xl font-bold text-[#6b6b6b]">Zzen Labs</p>
-            <p className="text-xs text-[#3d3d3d] mt-1 max-w-xs">
+            <p className="text-[9px] tracking-[0.4em] uppercase text-[#555] mb-1">Patrocinador oficial</p>
+            <p className="text-xl font-bold text-white">Zzen Labs</p>
+            <p className="text-sm text-[#888] mt-1 max-w-xs">
               Nootrópicos para el rendimiento mental. Porque el cerebro también necesita entrenar.
             </p>
           </div>
@@ -177,7 +176,7 @@ export default function HomeSection() {
             href="https://zzenlabs.com"
             target="_blank"
             rel="noopener noreferrer"
-            className="shrink-0 px-5 py-2 border border-[#2a2a2a] text-[11px] tracking-widest uppercase text-[#3d3d3d] hover:border-[#00ff87]/40 hover:text-[#6b6b6b] transition-all duration-200"
+            className="shrink-0 px-5 py-2 border border-[#444] text-[11px] tracking-widest uppercase text-[#aaa] hover:border-[#00ff87] hover:text-[#00ff87] transition-all duration-200"
           >
             zzenlabs.com →
           </a>
